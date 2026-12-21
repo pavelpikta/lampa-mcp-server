@@ -30,8 +30,8 @@
     "release": "semantic-release"
   },
   "dependencies": {
-    "@cloudflare/workers-oauth-provider": "^1.4.2",
-    "@modelcontextprotocol/server": "^2.5.0",
+    "@cloudflare/workers-oauth-provider": "^1.5.0",
+    "@modelcontextprotocol/server": "^2.6.0",
     "agents": "^0.37.1",
     "hono": "^5.0.2",
     "zod": "^4.6.7"
