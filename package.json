@@ -32,7 +32,7 @@
   "dependencies": {
     "@cloudflare/workers-oauth-provider": "^1.4.2",
     "@modelcontextprotocol/server": "^2.5.0",
-    "agents": "^0.36.0",
+    "agents": "^0.37.1",
     "hono": "^4.13.24",
     "zod": "^4.6.7"
   },
@@ -50,7 +50,7 @@
     "typescript": "~6.0.2",
     "typescript-eslint": "^8.76.0",
     "vitest": "^5.1.2",
-    "wrangler": "^4.173.1"
+    "wrangler": "^4.176.0"
   },
   "engines": {
     "node": ">=20"
